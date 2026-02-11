@@ -1,0 +1,62 @@
+
+
+
+li{
+list-style-type: none;
+}
+
+.nav-link{
+color: white;
+font-weight: bold;
+text-decoration: none;
+}
+
+.nav-link:hover{
+color: black;
+}
+
+.nav-b{
+background-color: teal;
+height: 70px;
+}
+
+.header-bg{
+background-image: url(https://wallpapers.com/images/featured/sfondo-di-viaggio-we1aqvt6zacj99uk.jpg);
+background-attachment: fixed;
+background-position: center;
+background-repeat: no-repeat;
+}
+
+h1{
+color: white;
+font-weight: bold;
+background-color: teal;
+letter-spacing: 10px;
+
+
+}
+
+.fot{
+background-color: teal;
+
+}
+
+.card{
+margin-top: 40px;
+background-color: teal;
+color: white;
+display: flex;
+margin-left: auto;
+margin-right: auto;
+transition: transform 0.5s ease;
+
+}
+
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+.accordion{
+    width: 30%;
+}
